@@ -21,6 +21,7 @@ import { HomeHero } from "@/components/HomeHero";
 import { Reveal } from "@/components/MotionProvider";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProjectEnquiryCta } from "@/components/ProjectEnquiryCta";
+import { LocationSection } from "@/components/LocationSection";
 import {
   clientsData,
   getWhatsAppUrl,
@@ -483,6 +484,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* 9. Official Company Location */}
+      <LocationSection />
     </>
   );
 }

@@ -86,6 +86,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${plusJakarta.variable} ${spaceGrotesk.variable}`}
     >
       <body className="font-sans text-[#182333] antialiased bg-white">

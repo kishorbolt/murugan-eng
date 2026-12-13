@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { ContactFormClient } from "@/components/ContactFormClient";
+import { LocationSection } from "@/components/LocationSection";
 import { getWhatsAppUrl, siteConfig } from "@/data/company";
 
 export const metadata: Metadata = {
@@ -172,6 +173,12 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      {/* Full-Width Location Section */}
+      <LocationSection
+        heading="Find Our Location"
+        subtitle="Visit Sri Murugan Engineering Company."
+      />
     </>
   );
 }
